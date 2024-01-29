@@ -1,8 +1,22 @@
 ![css](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/5f318e95-81e0-4e11-878c-4ede552751b1)
+
 ![html](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/4dc8d996-87fb-4f75-8f83-49847633765b)
-![javascript](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/7ac8a69c-959d-472b-87bb-be8222edcced)
+
+
+![javascript](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/9e7fd891-e6eb-4940-81aa-c40b70937cb0)
+
+
 ![vs code](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/8dbf3901-58df-4e8e-b427-0040006e10b8)
-![png-transparent-mysql-logo-mysql-database-web-development-computer-software-dolphin-marine-mammal-animals-text-thumbnail](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/b8a72b75-d146-48cf-866e-fd2ce595adae)
-![kisspng-machine-learning-with-r-r-for-data-science-medical-image-analysis-in-r-5b6dc893eae191 8019337015339214279621](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/7c68a166-cf42-453a-bad1-c635f337845e)
-![png-transparent-c-logo-the-c-programming-language-computer-icons-computer-programming-source-code-programming-miscellaneous-template-blue](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/75d76513-e536-49dc-8dbc-3a5d505c1d9b)
-![kisspng-professional-python-programmer-computer-programmin-python-logo-download-5b47725c1cc0d6 3474912915314089881178](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/1b85bf71-614e-4f54-926f-3b4a77c8a041)
+
+
+
+![logo-mysql-26295](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/927d620f-7290-4308-99a2-1877ec915bcd)
+
+
+![kisspng-professional-python-programmer-computer-programmin-python-logo-download-5b47725c473774 6340274515314089882917](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/078ca590-28ee-4492-8b5b-67643d06c66b)
+
+![c-logo](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/27219a49-5745-4851-abef-cfd1182d612f)
+
+![R](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/d316bd8e-6bea-4674-bf9f-519af65db07b)
+
+
