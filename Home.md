@@ -10,13 +10,7 @@
 
 
 
-![logo-mysql-26295](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/927d620f-7290-4308-99a2-1877ec915bcd)
-
-
-![kisspng-professional-python-programmer-computer-programmin-python-logo-download-5b47725c473774 6340274515314089882917](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/078ca590-28ee-4492-8b5b-67643d06c66b)
-
-![c-logo](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/27219a49-5745-4851-abef-cfd1182d612f)
-
-![R](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/d316bd8e-6bea-4674-bf9f-519af65db07b)
-
-
+![logo-mysql-26295](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/234944ac-905a-4ee5-87a4-a81d2fa1c08e)
+![R](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/4e4c4f66-936a-4638-86e3-1b0dea1e4c5d)
+![c-logo](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/97e619de-9eee-4680-9d30-3d1b0852c5c7)
+![kisspng-professional-python-prog](https://github.com/Mouniro824/Mounir-Kabbara/assets/82243093/abd4cde1-6111-46c9-99ac-d9bcb10c9129)
